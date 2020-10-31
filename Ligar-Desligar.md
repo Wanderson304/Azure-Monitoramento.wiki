@@ -6,3 +6,4 @@
 2 - [Notificação de encerramento para instâncias de conjuntos de dimensionamento de máquinas virtuais do Azure](https://docs.microsoft.com/pt-br/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-terminate-notification) <br>
 3 - [Automatizar inicialização e desligamento de VMs do Azure](https://cloudsquad.com.br/azure/automatizar-inicializacao-e-desligamento-de-vms-do-azure/) <br>
 4 - [Visão geral do recurso Iniciar/Parar VMs fora do horário comercial](https://docs.microsoft.com/pt-br/azure/automation/automation-solution-vm-management) <br>
+5 - [AzureCLI – Automatizando ligamento e desligamento de VM via Azure](https://fabiosilva.com.br/2017/11/06/azurecli-automatizando-ligamento-e-desligamento-de-vm-via-azure/) <br>
